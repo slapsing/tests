@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <title>Tests</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+</head>
+<body>
+<main class="runner">
+    <header class="runner__header">
+        <h1 class="runner__title">Tests</h1>
+
+        <div class="runner__controls">
+            <button id="runBtn" class="btn">Запустить тесты</button>
+
+            <label class="ctrl">
+                <span class="ctrl__label">Фильтр:</span>
+                <select id="filterSelect" class="ctrl__select">
+                    <option value="all">Все</option>
+                    <option value="failed">Только упавшие</option>
+                </select>
+            </label>
+
+            <button id="expandAllBtn" class="btn btn--ghost">Развернуть все</button>
+            <button id="collapseAllBtn" class="btn btn--ghost">Свернуть все</button>
+            <button id="exportBtn" class="btn btn--ghost">Экспорт JSON</button>
+        </div>
+    </header>
+
+    <section class="runner__log" aria-live="polite" aria-relevant="additions">
+        <div id="log" class="log"></div>
+    </section>
+</main>
+
+<script src="func.js"></script>
+<script src="tests.js"></script>
+</body>
+</html>
