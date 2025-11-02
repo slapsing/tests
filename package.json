@@ -1,0 +1,13 @@
+{
+  "name": "jest-sample",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:cov": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}

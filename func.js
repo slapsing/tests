@@ -16,7 +16,8 @@ function createAdder(a) {
 
 function repeatWord(word, count, {silent = false} = {}) {
     const list = Array.from({
-        length: Math.max(0, count | 0)}, (_, i) => `${word}${i + 1}`);
+        length: Math.max(0, count | 0)
+    }, (_, i) => `${word}${i + 1}`);
     const result = list.join(', ') + (list.length ? ', ' : '');
     if (!silent) alert(result);
     return result;
@@ -81,3 +82,12 @@ const createCounter = (initial = 0) => {
         }
     };
 };
+
+const api = {
+    MONTHS, getMonth, createAdder, repeatWord, getPercents,
+    countDown, sayHello, ZeroToNineAsync, random,
+    serverMock, createCounter, getRandomProductName, getRandomPrice, productNames
+};
+
+if (typeof module !== 'undefined' && module.exports) module.exports = api;
+if (typeof window !== 'undefined') Object.assign(window, api);
